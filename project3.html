@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>arrow function in javascript</title>
+    </head>
+    <body>
+        <p>javascript arrow functions methods</p>
+        <p id="result"></p>
+        <script>
+            const add = (a, b) => a + b;
+            const subtract = (a, b) => a - b;
+            const multiply = (a, b) => a * b;
+            const divide = (a, b) => a / b;
+
+            const num1 = 10;
+            const num2 = 5;
+
+            document.getElementById("result").innerHTML =
+                "Addition: " + add(num1, num2) + "<br>" +
+                "Subtraction: " + subtract(num1, num2) + "<br>" +
+                "Multiplication: " + multiply(num1, num2) + "<br>" +
+                "Division: " + divide(num1, num2);
+        </script>
+    </body>
+</html>

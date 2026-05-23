@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>javascript error handling</title>
+    </head>
+    <body>
+        <h1 style="color: blue;">Hello everyone!</h1>
+        <p id="message"></p>
+        <script>
+            try {
+                alert("Welcome to JavaScript error handling!");
+            }
+            catch (error) {
+                document.getElementById("message").innerHTML = "An error occurred: " + error.message;
+            }
+            finally {
+                document.getElementById("message").innerHTML += " This message is displayed regardless of errors.";
+            }
+            throw new Error("This is a custom error!");
+        </script>
+    </body>
+</html>
